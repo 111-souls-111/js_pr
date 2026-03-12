@@ -10,7 +10,7 @@ class Products {
 
             if (productStore.indexOf(id) === -1) {
                 ActiveText = "Добавить в корзину"
-                    // ActiveClass = "products-element__btn"
+                ActiveClass = "products-element__btn"
             } else {
                 ActiveText = "Удалить из корзины"
                 ActiveClass = " products-element__btn_active"
