@@ -15,7 +15,7 @@ class Products {
                 ActiveText = "Удалить из корзины"
                 ActiveClass = " products-element__btn_active"
             }
-            // console.log(id, name, price, img)
+            console.log(id, name, price, img)
             htmlCatalog += `
                 <li class="product-element", id=${id}>
                     <span class ="products-element__name">${name}</span>
