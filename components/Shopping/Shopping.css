@@ -1,0 +1,36 @@
+.shopping-container {
+    width: 97%;
+    height: 97vh;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: auto;
+    padding: var(--spacing-large);
+    box-shadow: var(--box-shadow);
+    background-color: aliceblue;
+}
+
+.shopping-container__name {
+    padding: var(--cpacing-medium);
+    font-weight: bold;
+}
+
+.shopping-container__price {
+    padding: var(--cpacing-medium);
+    font-weight: bold;
+    color: darkgrey;
+}
+
+.shopping-close {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    top: 20px;
+    right: 20px;
+    background-image: url(img/CloseCircle.svg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    cursor: pointer;
+}

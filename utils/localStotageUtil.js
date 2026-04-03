@@ -16,8 +16,8 @@ class LocalStorageUtil {
     putProducts(id) {
         let products = this.getProducts();
         let pushProduct = false;
-        const insex = products.indexOf(id);
-        products.push(id);
+        const index = products.indexOf(id);
+        // products.push(id);
 
         if (index === -1) {
             products.push(id);
@@ -38,6 +38,6 @@ class LocalStorageUtil {
 
 const localStorageUtil = new LocalStorageUtil();
 
-localStorageUtil.putProducts('el1');
-localStorageUtil.putProducts('el2');
+// localStorageUtil.putProducts('el1');
+// localStorageUtil.putProducts('el2');
 // console.log(a)
